@@ -1,0 +1,28 @@
+# Virtual environment
+am-copilot/
+.venv/
+venv/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local scratch / temporary data
+*.log
+tmp/
+temp/
